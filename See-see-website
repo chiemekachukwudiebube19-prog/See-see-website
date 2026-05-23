@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>See See - Premium Websites That Convert</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: white;
+      line-height: 1.6;
+    }
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&q=80');
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+    .hero-content h1 {
+      font-size: 4.5rem;
+      background: linear-gradient(90deg, #00f5ff, #ffffff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+      text-shadow: 0 0 30px rgba(0, 245, 255, 0.5);
+    }
+    .tagline {
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      color: #00f5ff;
+    }
+    .btn {
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      background: #00f5ff;
+      color: black;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.1);
+      background: white;
+    }
+    section {
+      padding: 80px 20px;
+    }
+    .services {
+      background: #111;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 15px;
+      border: 1px solid #00f5ff33;
+    }
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #000;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>SEE SEE</h1>
+      <p class="tagline">Premium Websites That Convert</p>
+      <p style="font-size:1.3rem; max-width:700px; margin:0 auto 30px;">
+        We design and build fast, beautiful & high-converting websites for businesses in Nigeria and beyond.
+      </p>
+      <button class="btn" onclick="window.location.href='https://wa.me/2347026367122'">Get Your Website Now</button>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2 style="text-align:center; margin-bottom:50px; font-size:2.5rem;">Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Business Websites</h3>
+        <p>Professional company websites that make your brand stand out.</p>
+      </div>
+      <div class="card">
+        <h3>E-commerce Stores</h3>
+        <p>Online shops wey go sell fast with secure payment.</p>
+      </div>
+      <div class="card">
+        <h3>Landing Pages</h3>
+        <p>High converting pages for your products and services.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section style="text-align:center; background:#0a0a0a;">
+    <h2 style="font-size:2.8rem; margin-bottom:20px;">Ready to Get Your Website?</h2>
+    <p style="font-size:1.4rem; margin-bottom:40px;">Fast delivery • Affordable • Professional</p>
+    <a href="https://wa.me/2347026367122" class="btn" style="font-size:1.5rem; padding:20px 50px;">
+      Chat on WhatsApp: 07026367122
+    </a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 See See - Website Creators | Lagos, Nigeria</p>
+    <p>WhatsApp: <strong>07026367122</strong></p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/2347026367122" class="whatsapp">
+    💬 WhatsApp Us
+  </a>
+
+</body>
+</html>
